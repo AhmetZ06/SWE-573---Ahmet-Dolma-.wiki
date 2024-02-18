@@ -6,3 +6,11 @@ Then, when I got nothing, I searched for health-care applications. Additionally,
 
 ## Vue Expenses Application: 
 https://github.com/simplyvinay/vue-expenses
+
+### Reasons Why this is a good repository 
+
+  I think that, this repository is good because it defines the project in hand well, it explained the project's backend and frontend parts seperately, contains instructions for local building and also gives readme to help most of the subjects covered in the project. It explains where the project is created, how it is created and the programming languages that are used while creating it. It contains files that you can download so that you can try it on your computer, so good for you.
+
+### Problems (negative comments on the repository )
+
+  When we tried to work on this project specifically, we saw that it was not up to date, so because of it we had to play with the code and it wasted our time a little bit. 
