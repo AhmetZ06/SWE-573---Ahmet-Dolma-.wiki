@@ -28,4 +28,4 @@ I also would want a personalized dashboard where all my current reads, recommend
 Then, it'd be cool to have a chat feature where I can connect with fellow book lovers anonymously. It should have a smart system to match me with folks who genuinely share my interests, and not just random people. This way, it keeps the conversation interesting and relevant, filtering out anyone who's not really there for the love of books. A neat addition would be a sort of "entry quiz" for the chat feature. This quiz would be all about figuring out what kinds of books and genres we're into. It's a smart move to make sure everyone jumping into the chat is there because they're passionate about books, and not just looking to goof off. This way, we're more likely to meet people who are on the same page as us.
 
 
-** Thanks for the insights. **
+**Thanks for the insights.**
