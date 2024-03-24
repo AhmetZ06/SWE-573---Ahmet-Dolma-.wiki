@@ -1,1 +1,8 @@
-Welcome to the Ahmet-s-Repo wiki!
+This repository is created for SWE 573. The project's name is community master. The table of content is shown as below:
+
+1. [Example of Good Repository](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Example-of-A-good-repository-%E2%80%90-SWE-573-HMW-1-%E2%80%90-1st-try)
+2. [Requirement elicitation example](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Requirement-Elicitation-For-Community-Spesific-Information-Management-System-%E2%80%90-(People-that-loves-the-books))
+3. [SRS Document for Community Master](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Software-Requirements-Specification-for-Community-Platform-%E2%80%90)
+4. [Mock Up Scenario Example for Community Master](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Mock-Up-Scenerio-Example)
+5. [Mock up Screens For Community Master(https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Mock-Up-Scenerio-Examples-Updated)
+6. [Class Diagram](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Class-Diagram-of-the-Community-Master)
