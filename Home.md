@@ -11,8 +11,8 @@ This repository is created for SWE 573. The project's name is community master. 
     2. [Use Case Diagram](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Use-Case-Diagram)
     3. Sequence Diagrams
         * [Sequence Diagram For User Registration](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-User-Registration)
-    * [Sequence Diagram For Content Creation](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Content-Createion-Sequence-Diagram)
-    * [Sequence Diagram For Reporting Inappropriate Content](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Reporting-Inappropriate-Content)
-    * [Sequence Diagram For Joining A Community](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Joining-A-Community)
-    * [Sequence Diagram For Following A User](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Following-a-User)
-    * [Sequence Diagram For Achieving A Community](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Achieving-a-Community)
+        * [Sequence Diagram For Content Creation](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Content-Createion-Sequence-Diagram)
+        * [Sequence Diagram For Reporting Inappropriate Content](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Reporting-Inappropriate-Content)
+        * [Sequence Diagram For Joining A Community](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Joining-A-Community)
+        * [Sequence Diagram For Following A User](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Following-a-User)
+        * [Sequence Diagram For Achieving A Community](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Achieving-a-Community)
