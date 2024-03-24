@@ -11,3 +11,4 @@ This repository is created for SWE 573. The project's name is community master. 
  * [Use Case Diagram](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Use-Case-Diagram)
  * Sequence Diagrams
  * * [Sequence Diagram For User Registration](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-User-Registration)
+* * [Sequence Diagram For Content Creation](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Content-Createion-Sequence-Diagram)
