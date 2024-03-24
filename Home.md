@@ -16,3 +16,4 @@ This repository is created for SWE 573. The project's name is community master. 
         * [Sequence Diagram For Joining A Community](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Joining-A-Community)
         * [Sequence Diagram For Following A User](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Following-a-User)
         * [Sequence Diagram For Achieving A Community](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-Achieving-a-Community)
+7. [Project Plan](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Plan-of-the-Project)
