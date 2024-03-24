@@ -7,3 +7,4 @@ This repository is created for SWE 573. The project's name is community master. 
 5. [Mock up Screens For Community Master](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Mock-Up-Scenerio-Examples-Updated)
 6. [Class Diagram](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Class-Diagram-of-the-Community-Master)
 7. [Use Case Diagram](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Use-Case-Diagram)
+8. [Sequence Diagram For User Registration](https://github.com/AhmetZ06/Ahmet-s-Repo/wiki/Sequence-Diagram-For-User-Registration)
